@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
+    "@vercel/analytics": "^2.0.1",
     "baseline-browser-mapping": "^2.10.37",
     "caniuse-lite": "^1.0.30001799",
     "framer-motion": "^12.38.0",
